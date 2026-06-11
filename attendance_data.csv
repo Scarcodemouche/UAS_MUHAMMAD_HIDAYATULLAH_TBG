@@ -1,0 +1,301 @@
+timestamp,building,attendance_count
+2025-01-01 07:00:00,Fakultas Sains dan Teknologi,286
+2025-01-01 07:00:00,Perpustakaan,62
+2025-01-01 07:00:00,Auditorium,177
+2025-01-01 07:01:00,Fakultas Sains dan Teknologi,197
+2025-01-01 07:01:00,Perpustakaan,206
+2025-01-01 07:01:00,Auditorium,134
+2025-01-01 07:02:00,Fakultas Sains dan Teknologi,148
+2025-01-01 07:02:00,Perpustakaan,200
+2025-01-01 07:02:00,Auditorium,186
+2025-01-01 07:03:00,Fakultas Sains dan Teknologi,38
+2025-01-01 07:03:00,Perpustakaan,296
+2025-01-01 07:03:00,Auditorium,159
+2025-01-01 07:04:00,Fakultas Sains dan Teknologi,272
+2025-01-01 07:04:00,Perpustakaan,248
+2025-01-01 07:04:00,Auditorium,264
+2025-01-01 07:05:00,Fakultas Sains dan Teknologi,91
+2025-01-01 07:05:00,Perpustakaan,272
+2025-01-01 07:05:00,Auditorium,294
+2025-01-01 07:06:00,Fakultas Sains dan Teknologi,282
+2025-01-01 07:06:00,Perpustakaan,270
+2025-01-01 07:06:00,Auditorium,122
+2025-01-01 07:07:00,Fakultas Sains dan Teknologi,89
+2025-01-01 07:07:00,Perpustakaan,27
+2025-01-01 07:07:00,Auditorium,194
+2025-01-01 07:08:00,Fakultas Sains dan Teknologi,60
+2025-01-01 07:08:00,Perpustakaan,104
+2025-01-01 07:08:00,Auditorium,228
+2025-01-01 07:09:00,Fakultas Sains dan Teknologi,174
+2025-01-01 07:09:00,Perpustakaan,151
+2025-01-01 07:09:00,Auditorium,224
+2025-01-01 07:10:00,Fakultas Sains dan Teknologi,87
+2025-01-01 07:10:00,Perpustakaan,42
+2025-01-01 07:10:00,Auditorium,60
+2025-01-01 07:11:00,Fakultas Sains dan Teknologi,258
+2025-01-01 07:11:00,Perpustakaan,263
+2025-01-01 07:11:00,Auditorium,244
+2025-01-01 07:12:00,Fakultas Sains dan Teknologi,181
+2025-01-01 07:12:00,Perpustakaan,282
+2025-01-01 07:12:00,Auditorium,275
+2025-01-01 07:13:00,Fakultas Sains dan Teknologi,194
+2025-01-01 07:13:00,Perpustakaan,194
+2025-01-01 07:13:00,Auditorium,119
+2025-01-01 07:14:00,Fakultas Sains dan Teknologi,245
+2025-01-01 07:14:00,Perpustakaan,186
+2025-01-01 07:14:00,Auditorium,136
+2025-01-01 07:15:00,Fakultas Sains dan Teknologi,92
+2025-01-01 07:15:00,Perpustakaan,216
+2025-01-01 07:15:00,Auditorium,91
+2025-01-01 07:16:00,Fakultas Sains dan Teknologi,24
+2025-01-01 07:16:00,Perpustakaan,76
+2025-01-01 07:16:00,Auditorium,180
+2025-01-01 07:17:00,Fakultas Sains dan Teknologi,174
+2025-01-01 07:17:00,Perpustakaan,75
+2025-01-01 07:17:00,Auditorium,75
+2025-01-01 07:18:00,Fakultas Sains dan Teknologi,60
+2025-01-01 07:18:00,Perpustakaan,32
+2025-01-01 07:18:00,Auditorium,214
+2025-01-01 07:19:00,Fakultas Sains dan Teknologi,78
+2025-01-01 07:19:00,Perpustakaan,236
+2025-01-01 07:19:00,Auditorium,142
+2025-01-01 07:20:00,Fakultas Sains dan Teknologi,186
+2025-01-01 07:20:00,Perpustakaan,116
+2025-01-01 07:20:00,Auditorium,69
+2025-01-01 07:21:00,Fakultas Sains dan Teknologi,183
+2025-01-01 07:21:00,Perpustakaan,121
+2025-01-01 07:21:00,Auditorium,259
+2025-01-01 07:22:00,Fakultas Sains dan Teknologi,258
+2025-01-01 07:22:00,Perpustakaan,108
+2025-01-01 07:22:00,Auditorium,116
+2025-01-01 07:23:00,Fakultas Sains dan Teknologi,209
+2025-01-01 07:23:00,Perpustakaan,231
+2025-01-01 07:23:00,Auditorium,113
+2025-01-01 07:24:00,Fakultas Sains dan Teknologi,170
+2025-01-01 07:24:00,Perpustakaan,243
+2025-01-01 07:24:00,Auditorium,242
+2025-01-01 07:25:00,Fakultas Sains dan Teknologi,266
+2025-01-01 07:25:00,Perpustakaan,34
+2025-01-01 07:25:00,Auditorium,102
+2025-01-01 07:26:00,Fakultas Sains dan Teknologi,283
+2025-01-01 07:26:00,Perpustakaan,108
+2025-01-01 07:26:00,Auditorium,242
+2025-01-01 07:27:00,Fakultas Sains dan Teknologi,280
+2025-01-01 07:27:00,Perpustakaan,110
+2025-01-01 07:27:00,Auditorium,129
+2025-01-01 07:28:00,Fakultas Sains dan Teknologi,120
+2025-01-01 07:28:00,Perpustakaan,145
+2025-01-01 07:28:00,Auditorium,265
+2025-01-01 07:29:00,Fakultas Sains dan Teknologi,227
+2025-01-01 07:29:00,Perpustakaan,26
+2025-01-01 07:29:00,Auditorium,142
+2025-01-01 07:30:00,Fakultas Sains dan Teknologi,99
+2025-01-01 07:30:00,Perpustakaan,254
+2025-01-01 07:30:00,Auditorium,153
+2025-01-01 07:31:00,Fakultas Sains dan Teknologi,172
+2025-01-01 07:31:00,Perpustakaan,198
+2025-01-01 07:31:00,Auditorium,100
+2025-01-01 07:32:00,Fakultas Sains dan Teknologi,252
+2025-01-01 07:32:00,Perpustakaan,188
+2025-01-01 07:32:00,Auditorium,203
+2025-01-01 07:33:00,Fakultas Sains dan Teknologi,292
+2025-01-01 07:33:00,Perpustakaan,235
+2025-01-01 07:33:00,Auditorium,243
+2025-01-01 07:34:00,Fakultas Sains dan Teknologi,125
+2025-01-01 07:34:00,Perpustakaan,167
+2025-01-01 07:34:00,Auditorium,127
+2025-01-01 07:35:00,Fakultas Sains dan Teknologi,248
+2025-01-01 07:35:00,Perpustakaan,289
+2025-01-01 07:35:00,Auditorium,79
+2025-01-01 07:36:00,Fakultas Sains dan Teknologi,187
+2025-01-01 07:36:00,Perpustakaan,25
+2025-01-01 07:36:00,Auditorium,49
+2025-01-01 07:37:00,Fakultas Sains dan Teknologi,182
+2025-01-01 07:37:00,Perpustakaan,187
+2025-01-01 07:37:00,Auditorium,95
+2025-01-01 07:38:00,Fakultas Sains dan Teknologi,181
+2025-01-01 07:38:00,Perpustakaan,42
+2025-01-01 07:38:00,Auditorium,188
+2025-01-01 07:39:00,Fakultas Sains dan Teknologi,43
+2025-01-01 07:39:00,Perpustakaan,189
+2025-01-01 07:39:00,Auditorium,260
+2025-01-01 07:40:00,Fakultas Sains dan Teknologi,132
+2025-01-01 07:40:00,Perpustakaan,56
+2025-01-01 07:40:00,Auditorium,100
+2025-01-01 07:41:00,Fakultas Sains dan Teknologi,244
+2025-01-01 07:41:00,Perpustakaan,294
+2025-01-01 07:41:00,Auditorium,64
+2025-01-01 07:42:00,Fakultas Sains dan Teknologi,24
+2025-01-01 07:42:00,Perpustakaan,266
+2025-01-01 07:42:00,Auditorium,27
+2025-01-01 07:43:00,Fakultas Sains dan Teknologi,178
+2025-01-01 07:43:00,Perpustakaan,170
+2025-01-01 07:43:00,Auditorium,37
+2025-01-01 07:44:00,Fakultas Sains dan Teknologi,201
+2025-01-01 07:44:00,Perpustakaan,291
+2025-01-01 07:44:00,Auditorium,284
+2025-01-01 07:45:00,Fakultas Sains dan Teknologi,175
+2025-01-01 07:45:00,Perpustakaan,276
+2025-01-01 07:45:00,Auditorium,270
+2025-01-01 07:46:00,Fakultas Sains dan Teknologi,226
+2025-01-01 07:46:00,Perpustakaan,273
+2025-01-01 07:46:00,Auditorium,203
+2025-01-01 07:47:00,Fakultas Sains dan Teknologi,276
+2025-01-01 07:47:00,Perpustakaan,21
+2025-01-01 07:47:00,Auditorium,230
+2025-01-01 07:48:00,Fakultas Sains dan Teknologi,257
+2025-01-01 07:48:00,Perpustakaan,267
+2025-01-01 07:48:00,Auditorium,58
+2025-01-01 07:49:00,Fakultas Sains dan Teknologi,32
+2025-01-01 07:49:00,Perpustakaan,148
+2025-01-01 07:49:00,Auditorium,226
+2025-01-01 07:50:00,Fakultas Sains dan Teknologi,84
+2025-01-01 07:50:00,Perpustakaan,42
+2025-01-01 07:50:00,Auditorium,149
+2025-01-01 07:51:00,Fakultas Sains dan Teknologi,291
+2025-01-01 07:51:00,Perpustakaan,134
+2025-01-01 07:51:00,Auditorium,172
+2025-01-01 07:52:00,Fakultas Sains dan Teknologi,29
+2025-01-01 07:52:00,Perpustakaan,292
+2025-01-01 07:52:00,Auditorium,230
+2025-01-01 07:53:00,Fakultas Sains dan Teknologi,91
+2025-01-01 07:53:00,Perpustakaan,50
+2025-01-01 07:53:00,Auditorium,267
+2025-01-01 07:54:00,Fakultas Sains dan Teknologi,57
+2025-01-01 07:54:00,Perpustakaan,59
+2025-01-01 07:54:00,Auditorium,134
+2025-01-01 07:55:00,Fakultas Sains dan Teknologi,63
+2025-01-01 07:55:00,Perpustakaan,33
+2025-01-01 07:55:00,Auditorium,162
+2025-01-01 07:56:00,Fakultas Sains dan Teknologi,214
+2025-01-01 07:56:00,Perpustakaan,217
+2025-01-01 07:56:00,Auditorium,214
+2025-01-01 07:57:00,Fakultas Sains dan Teknologi,257
+2025-01-01 07:57:00,Perpustakaan,225
+2025-01-01 07:57:00,Auditorium,90
+2025-01-01 07:58:00,Fakultas Sains dan Teknologi,186
+2025-01-01 07:58:00,Perpustakaan,135
+2025-01-01 07:58:00,Auditorium,180
+2025-01-01 07:59:00,Fakultas Sains dan Teknologi,134
+2025-01-01 07:59:00,Perpustakaan,108
+2025-01-01 07:59:00,Auditorium,49
+2025-01-01 08:00:00,Fakultas Sains dan Teknologi,220
+2025-01-01 08:00:00,Perpustakaan,156
+2025-01-01 08:00:00,Auditorium,141
+2025-01-01 08:01:00,Fakultas Sains dan Teknologi,44
+2025-01-01 08:01:00,Perpustakaan,195
+2025-01-01 08:01:00,Auditorium,263
+2025-01-01 08:02:00,Fakultas Sains dan Teknologi,245
+2025-01-01 08:02:00,Perpustakaan,211
+2025-01-01 08:02:00,Auditorium,160
+2025-01-01 08:03:00,Fakultas Sains dan Teknologi,95
+2025-01-01 08:03:00,Perpustakaan,69
+2025-01-01 08:03:00,Auditorium,236
+2025-01-01 08:04:00,Fakultas Sains dan Teknologi,188
+2025-01-01 08:04:00,Perpustakaan,280
+2025-01-01 08:04:00,Auditorium,106
+2025-01-01 08:05:00,Fakultas Sains dan Teknologi,168
+2025-01-01 08:05:00,Perpustakaan,173
+2025-01-01 08:05:00,Auditorium,63
+2025-01-01 08:06:00,Fakultas Sains dan Teknologi,160
+2025-01-01 08:06:00,Perpustakaan,290
+2025-01-01 08:06:00,Auditorium,210
+2025-01-01 08:07:00,Fakultas Sains dan Teknologi,247
+2025-01-01 08:07:00,Perpustakaan,296
+2025-01-01 08:07:00,Auditorium,251
+2025-01-01 08:08:00,Fakultas Sains dan Teknologi,191
+2025-01-01 08:08:00,Perpustakaan,137
+2025-01-01 08:08:00,Auditorium,236
+2025-01-01 08:09:00,Fakultas Sains dan Teknologi,29
+2025-01-01 08:09:00,Perpustakaan,231
+2025-01-01 08:09:00,Auditorium,104
+2025-01-01 08:10:00,Fakultas Sains dan Teknologi,161
+2025-01-01 08:10:00,Perpustakaan,85
+2025-01-01 08:10:00,Auditorium,170
+2025-01-01 08:11:00,Fakultas Sains dan Teknologi,95
+2025-01-01 08:11:00,Perpustakaan,183
+2025-01-01 08:11:00,Auditorium,139
+2025-01-01 08:12:00,Fakultas Sains dan Teknologi,151
+2025-01-01 08:12:00,Perpustakaan,158
+2025-01-01 08:12:00,Auditorium,130
+2025-01-01 08:13:00,Fakultas Sains dan Teknologi,90
+2025-01-01 08:13:00,Perpustakaan,264
+2025-01-01 08:13:00,Auditorium,212
+2025-01-01 08:14:00,Fakultas Sains dan Teknologi,254
+2025-01-01 08:14:00,Perpustakaan,76
+2025-01-01 08:14:00,Auditorium,221
+2025-01-01 08:15:00,Fakultas Sains dan Teknologi,257
+2025-01-01 08:15:00,Perpustakaan,86
+2025-01-01 08:15:00,Auditorium,39
+2025-01-01 08:16:00,Fakultas Sains dan Teknologi,64
+2025-01-01 08:16:00,Perpustakaan,271
+2025-01-01 08:16:00,Auditorium,34
+2025-01-01 08:17:00,Fakultas Sains dan Teknologi,105
+2025-01-01 08:17:00,Perpustakaan,124
+2025-01-01 08:17:00,Auditorium,231
+2025-01-01 08:18:00,Fakultas Sains dan Teknologi,274
+2025-01-01 08:18:00,Perpustakaan,131
+2025-01-01 08:18:00,Auditorium,202
+2025-01-01 08:19:00,Fakultas Sains dan Teknologi,211
+2025-01-01 08:19:00,Perpustakaan,160
+2025-01-01 08:19:00,Auditorium,271
+2025-01-01 08:20:00,Fakultas Sains dan Teknologi,115
+2025-01-01 08:20:00,Perpustakaan,26
+2025-01-01 08:20:00,Auditorium,153
+2025-01-01 08:21:00,Fakultas Sains dan Teknologi,277
+2025-01-01 08:21:00,Perpustakaan,53
+2025-01-01 08:21:00,Auditorium,278
+2025-01-01 08:22:00,Fakultas Sains dan Teknologi,263
+2025-01-01 08:22:00,Perpustakaan,169
+2025-01-01 08:22:00,Auditorium,169
+2025-01-01 08:23:00,Fakultas Sains dan Teknologi,166
+2025-01-01 08:23:00,Perpustakaan,211
+2025-01-01 08:23:00,Auditorium,48
+2025-01-01 08:24:00,Fakultas Sains dan Teknologi,36
+2025-01-01 08:24:00,Perpustakaan,203
+2025-01-01 08:24:00,Auditorium,262
+2025-01-01 08:25:00,Fakultas Sains dan Teknologi,66
+2025-01-01 08:25:00,Perpustakaan,62
+2025-01-01 08:25:00,Auditorium,235
+2025-01-01 08:26:00,Fakultas Sains dan Teknologi,83
+2025-01-01 08:26:00,Perpustakaan,49
+2025-01-01 08:26:00,Auditorium,248
+2025-01-01 08:27:00,Fakultas Sains dan Teknologi,27
+2025-01-01 08:27:00,Perpustakaan,165
+2025-01-01 08:27:00,Auditorium,230
+2025-01-01 08:28:00,Fakultas Sains dan Teknologi,207
+2025-01-01 08:28:00,Perpustakaan,289
+2025-01-01 08:28:00,Auditorium,275
+2025-01-01 08:29:00,Fakultas Sains dan Teknologi,137
+2025-01-01 08:29:00,Perpustakaan,251
+2025-01-01 08:29:00,Auditorium,71
+2025-01-01 08:30:00,Fakultas Sains dan Teknologi,225
+2025-01-01 08:30:00,Perpustakaan,70
+2025-01-01 08:30:00,Auditorium,281
+2025-01-01 08:31:00,Fakultas Sains dan Teknologi,217
+2025-01-01 08:31:00,Perpustakaan,136
+2025-01-01 08:31:00,Auditorium,72
+2025-01-01 08:32:00,Fakultas Sains dan Teknologi,175
+2025-01-01 08:32:00,Perpustakaan,242
+2025-01-01 08:32:00,Auditorium,122
+2025-01-01 08:33:00,Fakultas Sains dan Teknologi,47
+2025-01-01 08:33:00,Perpustakaan,96
+2025-01-01 08:33:00,Auditorium,129
+2025-01-01 08:34:00,Fakultas Sains dan Teknologi,147
+2025-01-01 08:34:00,Perpustakaan,44
+2025-01-01 08:34:00,Auditorium,252
+2025-01-01 08:35:00,Fakultas Sains dan Teknologi,166
+2025-01-01 08:35:00,Perpustakaan,208
+2025-01-01 08:35:00,Auditorium,205
+2025-01-01 08:36:00,Fakultas Sains dan Teknologi,259
+2025-01-01 08:36:00,Perpustakaan,248
+2025-01-01 08:36:00,Auditorium,293
+2025-01-01 08:37:00,Fakultas Sains dan Teknologi,135
+2025-01-01 08:37:00,Perpustakaan,240
+2025-01-01 08:37:00,Auditorium,269
+2025-01-01 08:38:00,Fakultas Sains dan Teknologi,120
+2025-01-01 08:38:00,Perpustakaan,234
+2025-01-01 08:38:00,Auditorium,144
+2025-01-01 08:39:00,Fakultas Sains dan Teknologi,193
+2025-01-01 08:39:00,Perpustakaan,120
+2025-01-01 08:39:00,Auditorium,55
